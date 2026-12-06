@@ -3,8 +3,7 @@ name: HiFINI-Auto-CheckIn
 on:
   workflow_dispatch:
   schedule:
-    # 北京时间 06:17 触发（UTC 22:17），避开整点/半点排队高峰
-    - cron: '17 22 * * *'
+    - cron: '00 16 * * *'
 
 jobs:
   build:
